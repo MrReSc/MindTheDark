@@ -151,6 +151,8 @@ th {
 #dokuwiki__header h1 img {
     float: left;
     margin-right: .5em;
+    height: 64px;
+    width: auto;
 }
 [dir=rtl] #dokuwiki__header h1 img {
     float: right;
